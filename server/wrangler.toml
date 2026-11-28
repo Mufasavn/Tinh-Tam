@@ -1,0 +1,11 @@
+name = "tinh-tam-nhac"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+# Create the namespace first: npx wrangler kv namespace create tinhtam  — then paste its id below.
+[[kv_namespaces]]
+binding = "REM"
+id = "PASTE_KV_NAMESPACE_ID"
