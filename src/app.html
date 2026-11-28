@@ -967,7 +967,7 @@ $('#importFile').addEventListener('change', (e) => {
   };
   rd.readAsText(f);
 });
-twoStep($('#btnWipe'), t('wipeConfirm'), () => { const keep = { lang: S.lang, theme: S.theme, bell: S.bell, wake: S.wake }; S = Object.assign(defaults(), keep); save(); toast(t('wiped')); renderAll(); });
+twoStep($('#btnWipe'), t('wipeConfirm'), () => { S = Object.assign({}, S, { sessions: [], active: null, sample: false }); unlockScreen(); save(); toast(t('wiped')); renderAll(); });
 
 /* ---------- tabs ---------- */
 let curTab = 'meditate';
